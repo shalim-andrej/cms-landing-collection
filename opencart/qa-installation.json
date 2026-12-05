@@ -1,0 +1,242 @@
+[
+  {
+    "OpenCart": "4.1.0.4",
+    "slug": "hz_landing",
+    "installer_and_module_install": "passed",
+    "admin_form_enable_save": "passed",
+    "steps": [
+      {
+        "success": "Success: The extension has been uploaded!"
+      },
+      {
+        "text": "Installing files 0 to 18 of 18",
+        "next": "http://127.0.0.1:8777/oc41/admin/index.php?route=marketplace/installer.xml&user_token=REDACTED&extension_install_id=9"
+      },
+      {
+        "success": "Success: You have modified extensions!"
+      },
+      {
+        "success": "Success: You have modified modules!"
+      },
+      {
+        "success": "Настройки сохранены. Если лендинг включён, остальные лендинги этой коллекции отключены."
+      }
+    ]
+  },
+  {
+    "OpenCart": "4.1.0.4",
+    "slug": "mkad_landing",
+    "installer_and_module_install": "passed",
+    "admin_form_enable_save": "passed",
+    "steps": [
+      {
+        "success": "Success: The extension has been uploaded!"
+      },
+      {
+        "text": "Installing files 0 to 23 of 23",
+        "next": "http://127.0.0.1:8777/oc41/admin/index.php?route=marketplace/installer.xml&user_token=REDACTED&extension_install_id=10"
+      },
+      {
+        "success": "Success: You have modified extensions!"
+      },
+      {
+        "success": "Success: You have modified modules!"
+      },
+      {
+        "success": "Настройки сохранены. Если лендинг включён, остальные лендинги этой коллекции отключены."
+      }
+    ]
+  },
+  {
+    "OpenCart": "4.1.0.4",
+    "slug": "yp_landing",
+    "installer_and_module_install": "passed",
+    "admin_form_enable_save": "passed",
+    "steps": [
+      {
+        "success": "Success: The extension has been uploaded!"
+      },
+      {
+        "text": "Installing files 0 to 29 of 29",
+        "next": "http://127.0.0.1:8777/oc41/admin/index.php?route=marketplace/installer.xml&user_token=REDACTED&extension_install_id=11"
+      },
+      {
+        "success": "Success: You have modified extensions!"
+      },
+      {
+        "success": "Success: You have modified modules!"
+      },
+      {
+        "success": "Настройки сохранены. Если лендинг включён, остальные лендинги этой коллекции отключены."
+      }
+    ]
+  },
+  {
+    "OpenCart": "4.1.0.4",
+    "slug": "obzhito_landing",
+    "installer_and_module_install": "passed",
+    "admin_form_enable_save": "passed",
+    "steps": [
+      {
+        "success": "Success: The extension has been uploaded!"
+      },
+      {
+        "text": "Installing files 0 to 27 of 27",
+        "next": "http://127.0.0.1:8777/oc41/admin/index.php?route=marketplace/installer.xml&user_token=REDACTED&extension_install_id=12"
+      },
+      {
+        "success": "Success: You have modified extensions!"
+      },
+      {
+        "success": "Success: You have modified modules!"
+      },
+      {
+        "success": "Настройки сохранены. Если лендинг включён, остальные лендинги этой коллекции отключены."
+      }
+    ]
+  },
+  {
+    "OpenCart": "4.1.0.4",
+    "slug": "kroshka_landing",
+    "installer_and_module_install": "passed",
+    "admin_form_enable_save": "passed",
+    "steps": [
+      {
+        "success": "Success: The extension has been uploaded!"
+      },
+      {
+        "text": "Installing files 0 to 22 of 22",
+        "next": "http://127.0.0.1:8777/oc41/admin/index.php?route=marketplace/installer.xml&user_token=REDACTED&extension_install_id=13"
+      },
+      {
+        "success": "Success: You have modified extensions!"
+      },
+      {
+        "success": "Success: You have modified modules!"
+      },
+      {
+        "success": "Настройки сохранены. Если лендинг включён, остальные лендинги этой коллекции отключены."
+      }
+    ]
+  },
+  {
+    "OpenCart": "4.0.2.3",
+    "slug": "hz_landing",
+    "installer_and_module_install": "passed",
+    "admin_form_enable_save": "passed",
+    "steps": [
+      {
+        "success": "Success: The extension has been uploaded!"
+      },
+      {
+        "text": "Install Progress",
+        "next": "http://127.0.0.1:8777/oc40/admin/index.php?route=marketplace/installer.vendor&user_token=REDACTED&extension_install_id=7"
+      },
+      {
+        "success": "Success: You have modified extensions!"
+      },
+      {
+        "success": "Success: You have modified modules!"
+      },
+      {
+        "success": "Настройки сохранены. Если лендинг включён, остальные лендинги этой коллекции отключены."
+      }
+    ]
+  },
+  {
+    "OpenCart": "4.0.2.3",
+    "slug": "mkad_landing",
+    "installer_and_module_install": "passed",
+    "admin_form_enable_save": "passed",
+    "steps": [
+      {
+        "success": "Success: The extension has been uploaded!"
+      },
+      {
+        "text": "Install Progress",
+        "next": "http://127.0.0.1:8777/oc40/admin/index.php?route=marketplace/installer.vendor&user_token=REDACTED&extension_install_id=8"
+      },
+      {
+        "success": "Success: You have modified extensions!"
+      },
+      {
+        "success": "Success: You have modified modules!"
+      },
+      {
+        "success": "Настройки сохранены. Если лендинг включён, остальные лендинги этой коллекции отключены."
+      }
+    ]
+  },
+  {
+    "OpenCart": "4.0.2.3",
+    "slug": "yp_landing",
+    "installer_and_module_install": "passed",
+    "admin_form_enable_save": "passed",
+    "steps": [
+      {
+        "success": "Success: The extension has been uploaded!"
+      },
+      {
+        "text": "Install Progress",
+        "next": "http://127.0.0.1:8777/oc40/admin/index.php?route=marketplace/installer.vendor&user_token=REDACTED&extension_install_id=9"
+      },
+      {
+        "success": "Success: You have modified extensions!"
+      },
+      {
+        "success": "Success: You have modified modules!"
+      },
+      {
+        "success": "Настройки сохранены. Если лендинг включён, остальные лендинги этой коллекции отключены."
+      }
+    ]
+  },
+  {
+    "OpenCart": "4.0.2.3",
+    "slug": "obzhito_landing",
+    "installer_and_module_install": "passed",
+    "admin_form_enable_save": "passed",
+    "steps": [
+      {
+        "success": "Success: The extension has been uploaded!"
+      },
+      {
+        "text": "Install Progress",
+        "next": "http://127.0.0.1:8777/oc40/admin/index.php?route=marketplace/installer.vendor&user_token=REDACTED&extension_install_id=10"
+      },
+      {
+        "success": "Success: You have modified extensions!"
+      },
+      {
+        "success": "Success: You have modified modules!"
+      },
+      {
+        "success": "Настройки сохранены. Если лендинг включён, остальные лендинги этой коллекции отключены."
+      }
+    ]
+  },
+  {
+    "OpenCart": "4.0.2.3",
+    "slug": "kroshka_landing",
+    "installer_and_module_install": "passed",
+    "admin_form_enable_save": "passed",
+    "steps": [
+      {
+        "success": "Success: The extension has been uploaded!"
+      },
+      {
+        "text": "Install Progress",
+        "next": "http://127.0.0.1:8777/oc40/admin/index.php?route=marketplace/installer.vendor&user_token=REDACTED&extension_install_id=11"
+      },
+      {
+        "success": "Success: You have modified extensions!"
+      },
+      {
+        "success": "Success: You have modified modules!"
+      },
+      {
+        "success": "Настройки сохранены. Если лендинг включён, остальные лендинги этой коллекции отключены."
+      }
+    ]
+  }
+]

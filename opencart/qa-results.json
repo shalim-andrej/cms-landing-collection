@@ -1,0 +1,256 @@
+[
+  {
+    "OpenCart": "4.1.0.4",
+    "template": "hz_landing",
+    "widths": [
+      1440,
+      900,
+      768,
+      390,
+      320
+    ],
+    "images_and_fonts": "passed",
+    "mobile_menu_FAQ": "passed",
+    "dialogs_open_close": 0,
+    "automatic_cover_motion": null,
+    "native_login_cart_product_unchanged": "passed",
+    "admin_plaintext_SEO_MAX_save": "passed",
+    "HTML_escaping_and_invalid_MAX_rejection": "passed",
+    "catalog_invalid_MAX_fallback": "passed",
+    "disable_restore_default_home": "passed",
+    "only_one_collection_landing_enabled": "passed",
+    "JS_errors": [],
+    "asset_HTTP_errors": []
+  },
+  {
+    "OpenCart": "4.1.0.4",
+    "template": "mkad_landing",
+    "widths": [
+      1440,
+      900,
+      768,
+      390,
+      320
+    ],
+    "images_and_fonts": "passed",
+    "mobile_menu_FAQ": "passed",
+    "dialogs_open_close": 0,
+    "automatic_cover_motion": {
+      "before": "0",
+      "after": "2"
+    },
+    "native_login_cart_product_unchanged": "passed",
+    "admin_plaintext_SEO_MAX_save": "passed",
+    "HTML_escaping_and_invalid_MAX_rejection": "passed",
+    "catalog_invalid_MAX_fallback": "passed",
+    "disable_restore_default_home": "passed",
+    "only_one_collection_landing_enabled": "passed",
+    "JS_errors": [],
+    "asset_HTTP_errors": []
+  },
+  {
+    "OpenCart": "4.1.0.4",
+    "template": "yp_landing",
+    "widths": [
+      1440,
+      900,
+      768,
+      390,
+      320
+    ],
+    "images_and_fonts": "passed",
+    "mobile_menu_FAQ": "passed",
+    "dialogs_open_close": 0,
+    "automatic_cover_motion": {
+      "before": "yandexmarket",
+      "after": "ozon"
+    },
+    "native_login_cart_product_unchanged": "passed",
+    "admin_plaintext_SEO_MAX_save": "passed",
+    "HTML_escaping_and_invalid_MAX_rejection": "passed",
+    "catalog_invalid_MAX_fallback": "passed",
+    "disable_restore_default_home": "passed",
+    "only_one_collection_landing_enabled": "passed",
+    "JS_errors": [],
+    "asset_HTTP_errors": []
+  },
+  {
+    "OpenCart": "4.1.0.4",
+    "template": "obzhito_landing",
+    "widths": [
+      1440,
+      900,
+      768,
+      390,
+      320
+    ],
+    "images_and_fonts": "passed",
+    "mobile_menu_FAQ": "passed",
+    "dialogs_open_close": 3,
+    "automatic_cover_motion": {
+      "before": "bare",
+      "after": "textile"
+    },
+    "native_login_cart_product_unchanged": "passed",
+    "admin_plaintext_SEO_MAX_save": "passed",
+    "HTML_escaping_and_invalid_MAX_rejection": "passed",
+    "catalog_invalid_MAX_fallback": "passed",
+    "disable_restore_default_home": "passed",
+    "only_one_collection_landing_enabled": "passed",
+    "JS_errors": [],
+    "asset_HTTP_errors": []
+  },
+  {
+    "OpenCart": "4.1.0.4",
+    "template": "kroshka_landing",
+    "widths": [
+      1440,
+      900,
+      768,
+      390,
+      320
+    ],
+    "images_and_fonts": "passed",
+    "mobile_menu_FAQ": "passed",
+    "dialogs_open_close": 4,
+    "automatic_cover_motion": {
+      "before": "cinnamon",
+      "after": "fondant"
+    },
+    "native_login_cart_product_unchanged": "passed",
+    "admin_plaintext_SEO_MAX_save": "passed",
+    "HTML_escaping_and_invalid_MAX_rejection": "passed",
+    "catalog_invalid_MAX_fallback": "passed",
+    "disable_restore_default_home": "passed",
+    "only_one_collection_landing_enabled": "passed",
+    "JS_errors": [],
+    "asset_HTTP_errors": []
+  },
+  {
+    "OpenCart": "4.0.2.3",
+    "template": "hz_landing",
+    "widths": [
+      1440,
+      900,
+      768,
+      390,
+      320
+    ],
+    "images_and_fonts": "passed",
+    "mobile_menu_FAQ": "passed",
+    "dialogs_open_close": 0,
+    "automatic_cover_motion": null,
+    "native_login_cart_product_unchanged": "passed",
+    "admin_plaintext_SEO_MAX_save": "passed",
+    "HTML_escaping_and_invalid_MAX_rejection": "passed",
+    "catalog_invalid_MAX_fallback": "passed",
+    "disable_restore_default_home": "passed",
+    "only_one_collection_landing_enabled": "passed",
+    "JS_errors": [],
+    "asset_HTTP_errors": []
+  },
+  {
+    "OpenCart": "4.0.2.3",
+    "template": "mkad_landing",
+    "widths": [
+      1440,
+      900,
+      768,
+      390,
+      320
+    ],
+    "images_and_fonts": "passed",
+    "mobile_menu_FAQ": "passed",
+    "dialogs_open_close": 0,
+    "automatic_cover_motion": {
+      "before": "0",
+      "after": "2"
+    },
+    "native_login_cart_product_unchanged": "passed",
+    "admin_plaintext_SEO_MAX_save": "passed",
+    "HTML_escaping_and_invalid_MAX_rejection": "passed",
+    "catalog_invalid_MAX_fallback": "passed",
+    "disable_restore_default_home": "passed",
+    "only_one_collection_landing_enabled": "passed",
+    "JS_errors": [],
+    "asset_HTTP_errors": []
+  },
+  {
+    "OpenCart": "4.0.2.3",
+    "template": "yp_landing",
+    "widths": [
+      1440,
+      900,
+      768,
+      390,
+      320
+    ],
+    "images_and_fonts": "passed",
+    "mobile_menu_FAQ": "passed",
+    "dialogs_open_close": 0,
+    "automatic_cover_motion": {
+      "before": "yandexmarket",
+      "after": "ozon"
+    },
+    "native_login_cart_product_unchanged": "passed",
+    "admin_plaintext_SEO_MAX_save": "passed",
+    "HTML_escaping_and_invalid_MAX_rejection": "passed",
+    "catalog_invalid_MAX_fallback": "passed",
+    "disable_restore_default_home": "passed",
+    "only_one_collection_landing_enabled": "passed",
+    "JS_errors": [],
+    "asset_HTTP_errors": []
+  },
+  {
+    "OpenCart": "4.0.2.3",
+    "template": "obzhito_landing",
+    "widths": [
+      1440,
+      900,
+      768,
+      390,
+      320
+    ],
+    "images_and_fonts": "passed",
+    "mobile_menu_FAQ": "passed",
+    "dialogs_open_close": 3,
+    "automatic_cover_motion": {
+      "before": "bare",
+      "after": "textile"
+    },
+    "native_login_cart_product_unchanged": "passed",
+    "admin_plaintext_SEO_MAX_save": "passed",
+    "HTML_escaping_and_invalid_MAX_rejection": "passed",
+    "catalog_invalid_MAX_fallback": "passed",
+    "disable_restore_default_home": "passed",
+    "only_one_collection_landing_enabled": "passed",
+    "JS_errors": [],
+    "asset_HTTP_errors": []
+  },
+  {
+    "OpenCart": "4.0.2.3",
+    "template": "kroshka_landing",
+    "widths": [
+      1440,
+      900,
+      768,
+      390,
+      320
+    ],
+    "images_and_fonts": "passed",
+    "mobile_menu_FAQ": "passed",
+    "dialogs_open_close": 4,
+    "automatic_cover_motion": {
+      "before": "cinnamon",
+      "after": "fondant"
+    },
+    "native_login_cart_product_unchanged": "passed",
+    "admin_plaintext_SEO_MAX_save": "passed",
+    "HTML_escaping_and_invalid_MAX_rejection": "passed",
+    "catalog_invalid_MAX_fallback": "passed",
+    "disable_restore_default_home": "passed",
+    "only_one_collection_landing_enabled": "passed",
+    "JS_errors": [],
+    "asset_HTTP_errors": []
+  }
+]

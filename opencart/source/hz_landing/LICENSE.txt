@@ -1,0 +1,2 @@
+Extension code: GNU General Public License v3 or later. https://www.gnu.org/licenses/gpl-3.0.html
+Third-party photos, illustrations, logos and fonts retain their original rights and licences. See assets and PROVENANCE-original.md. No OpenCart core files are included.
