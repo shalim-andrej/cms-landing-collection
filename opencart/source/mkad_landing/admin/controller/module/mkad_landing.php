@@ -5,7 +5,7 @@ class MkadLanding extends \Opencart\System\Engine\Controller {
         $this->load->language('extension/mkad_landing/module/mkad_landing');
         $this->document->setTitle('Москва за МКАД — лендинг');
         $data = [];
-        $defaults = ['max_url' => 'https://max.ru/id591002056026_biz2', 'seo_title' => 'Москва за МКАД — выходные ближе, чем кажется', 'seo_description' => 'Готовые маршруты выходного дня из Москвы без машины. Сергиев Посад, Коломна, Звенигород. Идеи для поездок и подробности в канале MAX «Москва за МКАД».', 'intro' => '', 'heading_1' => 'Не ждите', 'heading_2' => 'отпуска.'];
+        $defaults = ['max_url' => 'https://max.ru/u/f9LHodD0cOL-UfrTsNUzC_z68r0fqBMHdlN1bYIq5WIQJ3jV0DtfmFPuHyM', 'seo_title' => 'Москва за МКАД — выходные ближе, чем кажется', 'seo_description' => 'Готовые маршруты выходного дня из Москвы без машины. Сергиев Посад, Коломна, Звенигород. Идеи для поездок и подробности в канале MAX «Москва за МКАД».', 'intro' => '', 'heading_1' => 'Не ждите', 'heading_2' => 'отпуска.'];
         foreach ($defaults as $key => $value) {
             $saved = $this->config->get('module_mkad_landing_' . $key);
             $data[$key] = $this->config->has('module_mkad_landing_' . $key) && is_string($saved) ? $saved : $value;
@@ -22,7 +22,7 @@ class MkadLanding extends \Opencart\System\Engine\Controller {
         $json = [];
         if (!$this->user->hasPermission('modify', 'extension/mkad_landing/module/mkad_landing')) { $json['error']['warning'] = 'Недостаточно прав для изменения модуля.'; }
         if (($this->request->server['REQUEST_METHOD'] ?? '') !== 'POST') { $json['error']['warning'] = 'Используйте форму настроек.'; }
-        $defaults = ['max_url' => 'https://max.ru/id591002056026_biz2', 'seo_title' => 'Москва за МКАД — выходные ближе, чем кажется', 'seo_description' => 'Готовые маршруты выходного дня из Москвы без машины. Сергиев Посад, Коломна, Звенигород. Идеи для поездок и подробности в канале MAX «Москва за МКАД».', 'intro' => '', 'heading_1' => 'Не ждите', 'heading_2' => 'отпуска.'];
+        $defaults = ['max_url' => 'https://max.ru/u/f9LHodD0cOL-UfrTsNUzC_z68r0fqBMHdlN1bYIq5WIQJ3jV0DtfmFPuHyM', 'seo_title' => 'Москва за МКАД — выходные ближе, чем кажется', 'seo_description' => 'Готовые маршруты выходного дня из Москвы без машины. Сергиев Посад, Коломна, Звенигород. Идеи для поездок и подробности в канале MAX «Москва за МКАД».', 'intro' => '', 'heading_1' => 'Не ждите', 'heading_2' => 'отпуска.'];
         $settings = ['module_mkad_landing_status' => empty($this->request->post['module_mkad_landing_status']) ? 0 : 1];
         foreach ($defaults as $key => $default) {
             $raw = $this->request->post['module_mkad_landing_' . $key] ?? $default;

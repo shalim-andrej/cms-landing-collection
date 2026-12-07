@@ -18,7 +18,7 @@
 РЕДАКТИРОВАНИЕ
 В админке: статус, части H1, вступление, MAX, title, description. Остальные блоки: catalog/view/template/module/mkad_landing.twig. JavaScript, рецепты и часть карточек: catalog/view/assets/site.js. Изображения/шрифты: catalog/view/assets/. Стили: catalog/view/style.css. Это не визуальный редактор всех блоков.
 
-Ссылка по умолчанию: https://max.ru/id591002056026_biz2
+Ссылка по умолчанию: https://max.ru/u/f9LHodD0cOL-UfrTsNUzC_z68r0fqBMHdlN1bYIq5WIQJ3jV0DtfmFPuHyM
 Поле MAX принимает только HTTPS на max.ru / www.max.ru, без логина, пароля и нестандартного порта. В админке неверный адрес не сохраняется; на выводе дополнительно есть безопасный возврат к исходной ссылке. Текст экранируется, HTML не исполняется.
 
 ОГРАНИЧЕНИЯ
